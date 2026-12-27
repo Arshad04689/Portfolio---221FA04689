@@ -1,105 +1,90 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of Arshad — aspiring IT professional building practical web and cloud projects.">
+  <meta name="theme-color" content="#101827">
+  <title>Arshad | IT & Web Development Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Arshad home"><span class="brand-mark">A</span> arshad<span class="brand-dot">.</span></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a class="nav-cta" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="hero wrap" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> OPEN TO ENTRY-LEVEL IT OPPORTUNITIES</p>
+        <h1>Hi, I'm Arshad.<br><span>I build, learn</span><br>and solve problems.</h1>
+        <p class="hero-text">An aspiring IT professional interested in web development, technical support, cloud fundamentals and DevOps. I learn by building practical projects and improving them step by step.</p>
+        <div class="hero-actions"><a class="button primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a><a class="button secondary" href="https://github.com/Arshad04689" target="_blank" rel="noopener noreferrer">GitHub profile</a></div>
+        <div class="hero-meta"><span>Based in Hyderabad, India</span><span class="meta-line"></span><span>Learning by building</span></div>
+      </div>
+      <div class="hero-art" aria-label="Decorative code illustration">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="code-card"><div class="code-top"><i></i><i></i><i></i><span>about-me.js</span></div><pre><code><b>const</b> arshad = {
+  focus: [
+    <em>"IT Support"</em>,
+    <em>"Web Development"</em>,
+    <em>"AWS & DevOps"</em>
+  ],
+  mindset: <em>"keep learning"</em>,
+  available: <strong>true</strong>
+};
 
-    <div class="main-container">
-        <!-- Header Section -->
-        <header class="header">
-            <div class="container">
-                <div class="logo">
-                    <h1>My Portfolio</h1>
-                </div>
-                <nav class="navbar">
-                    <ul>
-                        <li><a href="#home">Home</a></li>
-                        <li><a href="#about">About</a></li>
-                        <li><a href="#projects">Projects</a></li>
-                        <li><a href="#contact">Contact</a></li>
-                    </ul>
-                </nav>
-            </div>
-        </header>
-
-        <!-- Main content sections -->
-        <div class="content">
-            <!-- Home Section -->
-            <section id="home" class="home-section">
-                <div class="container">
-                    <div class="intro">
-                        <h1>Hello, I'm <span>Arshad Rabbani</span></h1>
-                        <p>I'm a passionate web developer and designer.</p>
-                        <a href="#projects" class="btn">View My Work</a>
-                    </div>
-                    
-                </div>
-            </section>
-
-            <!-- About Section -->
-            <section id="about" class="about-section">
-                <div class="container">
-                    <h2>About Me</h2>
-                    <p>I am Arshad Rabbani,currently pursuing in Vignan university.I am a web developer with a passion for creating beautiful and functional websites. I have experience in various technologies, including HTML, CSS and more. I love learning new things and continuously improving my skills.</p>
-                </div>
-            </section>
-
-            <!-- Projects Section -->
-            <section id="projects" class="projects-section">
-                <div class="container">
-                    <h2>My Projects</h2>
-                    <div class="projects-grid">
-                        <div class="project-item">
-                            <img src="p1.jpg" alt="Project 1">            
-                            <h3>Animal image identification</h3>
-                            <p>In agriculture by providing real-time information, answering questions, and offering advice on various topics related to farming. </p>
-                        </div>
-                        <div class="project-item">
-                            <img src="p2.webp" alt="Project 2">
-                            <h3>Audio deep fake detection </h3>
-                            <p> It involves using a combination of historical data, player performance analytics, pitch conditions, weather forecasts, and other relevant factors.</p>
-                        </div>
-                        <div class="project-item">
-                            <img src="p3.webp" alt="Project 3">
-                            <h3>movie collection prediction</h3>
-                            <p> It involves analyzing a variety of factors, including pre-release data, historical trends, and market conditions.</p>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Contact Section -->
-            <section id="contact" class="contact-section">
-                <div class="container">
-                    <h2>Contact Me</h2>
-                    <p>If you'd like to get in touch, feel free to reach out through the form below.</p>
-                    <form action="#" method="post">
-                        <input type="text" name="name" placeholder="Your Name" required>
-                        <input type="email" name="email" placeholder="Your Email" required>
-                        <textarea name="message" placeholder="Your Message" required></textarea>
-                        <button type="submit" class="btn">Send Message</button>
-                    </form>
-                </div>
-            </section>
-        </div>
-
-        <!-- Footer Section -->
-        <footer class="footer">
-            <div class="container">
-                <p>&copy; 2024 Arshad Rabbani. All rights reserved.</p>
-                <div class="socials">
-                    <a href="https://www.instagram.com/lathifbasha_18?igsh=MTJkeWJuZTNnaG5vYQ==" target="_blank" title="instagram"><i class="fab fa-instagram"></i></a>
-                    <a href="https://github.com/lathif154" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
-                    <a href="https://x.com/LathifBash87125?t=n8NRRBofBNj-ldSKKVsj6g&s=09" target="_blank" title="Twitter"><i class="fab fa-twitter"></i></a>
-                </div>
-            </div>
-        </footer>
-    </div>
-
+<span class="code-comment">// building one project at a time</span></code></pre></div>
+        <div class="floating-tag tag-top">⌘ Problem solving</div><div class="floating-tag tag-bottom">☁ Cloud learning</div>
+      </div>
+    </section>
+    <section class="section about-section" id="about"><div class="wrap narrow">
+      <p class="eyebrow">A LITTLE ABOUT ME</p><h2>Curious by nature.<br><span>Practical by choice.</span></h2>
+      <p class="section-lead">I am working towards an entry-level role in IT. I enjoy understanding how applications work, troubleshooting issues and turning what I learn into small, useful projects. My current focus is strengthening my foundations in JavaScript, React, Git, Linux, SQL and AWS.</p>
+      <div class="values"><div><b>01</b><h3>Learn continuously</h3><p>Build fundamentals through hands-on practice.</p></div><div><b>02</b><h3>Keep it practical</h3><p>Document what works, what fails and what I improve.</p></div><div><b>03</b><h3>Work responsibly</h3><p>Be honest about project scope and keep improving.</p></div></div>
+    </div></section>
+    <section class="section skills-section" id="skills"><div class="wrap">
+      <p class="eyebrow">TOOLS & TECHNOLOGIES</p><h2>What I'm working with</h2>
+      <div class="skill-grid">
+        <article class="skill-card"><span>01</span><h3>Web fundamentals</h3><p>HTML · CSS · JavaScript</p></article>
+        <article class="skill-card"><span>02</span><h3>Frontend</h3><p>React · TypeScript · Vite</p></article>
+        <article class="skill-card"><span>03</span><h3>Developer tools</h3><p>Git · GitHub · npm</p></article>
+        <article class="skill-card"><span>04</span><h3>Cloud & systems</h3><p>AWS · Linux · Docker — learning</p></article>
+      </div>
+      <p class="small-note">This is a learning-in-progress skill list, not a claim of professional-level expertise.</p>
+    </div></section>
+    <section class="section projects-section" id="projects"><div class="wrap">
+      <div class="section-heading"><div><p class="eyebrow">SELECTED WORK</p><h2>Projects I'm building</h2></div><a class="text-link" href="https://github.com/Arshad04689?tab=repositories" target="_blank" rel="noopener noreferrer">All repositories ↗</a></div>
+      <div class="project-grid">
+        <article class="project-card featured"><div class="project-visual visual-store"><span class="visual-label">01 / APPLICATION</span><div class="store-window"><div class="store-bar">quickcart <span>•••</span></div><div class="store-content"><b>Order management</b><div class="store-row"><i></i><span></span><small>NEW</small></div><div class="store-row"><i></i><span></span><small>READY</small></div><div class="store-row"><i></i><span></span><small>IN PROGRESS</small></div></div></div></div><div class="project-info"><div class="project-type">React · TypeScript · Vite</div><h3>QuickCart — store operations prototype</h3><p>A frontend prototype exploring customer ordering and shop operations dashboards. Data is currently demo/local state; a production backend and database are future improvements.</p><a href="https://github.com/Arshad04689/orchid-reef-dove-stone" target="_blank" rel="noopener noreferrer">Private repository (not publicly viewable) ↗</a></div></article>
+        <article class="project-card"><div class="project-visual visual-number"><span class="visual-label">02 / JAVASCRIPT</span><div class="number-display">42<span>?</span></div><p>Random number generator</p></div><div class="project-info"><div class="project-type">HTML · CSS · JavaScript</div><h3>Random number generator</h3><p>A small browser project that generates a random integer within a user-provided range, with basic input validation.</p><a href="https://github.com/Arshad04689/MSD-Assignment-04" target="_blank" rel="noopener noreferrer">View repository ↗</a></div></article>
+        <article class="project-card"><div class="project-visual visual-toggle"><span class="visual-label">03 / JAVASCRIPT</span><div class="toggle-demo"><span>Interactive state</span><div class="toggle-pill"><i></i></div><b>ON</b></div></div><div class="project-info"><div class="project-type">HTML · CSS · JavaScript</div><h3>Interactive toggle</h3><p>A beginner JavaScript exercise that changes page styling and text when a button is toggled.</p><a href="https://github.com/Arshad04689/MSD-assignment-3" target="_blank" rel="noopener noreferrer">View repository ↗</a></div></article>
+      </div>
+    </div></section>
+    <section class="contact-section" id="contact"><div class="wrap contact-inner"><p class="eyebrow">LET'S CONNECT</p><h2>Have an opportunity<br>or a project in mind?</h2><p>I'm open to discussing entry-level IT, technical support, QA and junior web opportunities.</p><a class="button light" href="https://github.com/Arshad04689" target="_blank" rel="noopener noreferrer">Connect on GitHub ↗</a></div></section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><a class="brand" href="#home">arshad<span class="brand-dot">.</span></a><p>Built with HTML, CSS and JavaScript.</p><p>© <span id="year"></span> Arshad</p></div></footer>
+  <script>
+    const menuButton = document.querySelector('.menu-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    menuButton.addEventListener('click', () => {
+      const expanded = menuButton.getAttribute('aria-expanded') === 'true';
+      menuButton.setAttribute('aria-expanded', String(!expanded));
+      navLinks.classList.toggle('is-open', !expanded);
+    });
+    navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      navLinks.classList.remove('is-open');
+      menuButton.setAttribute('aria-expanded', 'false');
+    }));
+    document.querySelector('#year').textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
